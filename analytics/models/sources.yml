@@ -1,0 +1,7 @@
+sources:
+  - name: raw
+    tables:
+      - name: job_postings
+        description: ONe row per job_posting scrape, raw from the pipeline
+        config:
+          external_location: '../data/raw/raw_job_postings_*.parquet'
